@@ -29,4 +29,4 @@ It saves as much memory as it is possible. Also some improvements are possible.
 * bettertp.setperm - Allows command /btpallow.
 
 You can also change world permissions manually in BetterTP folder, i do not recommend editing in notepad from Microsoft.
-Edit it in Notepad++. When you mess it up just remove BetterTP folder and start server again.
+Edit it in Notepad++. When you mess it up just remove BetterTP folder and start server again or reload server.
