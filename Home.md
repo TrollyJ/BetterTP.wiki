@@ -14,6 +14,7 @@ It saves as much memory as it is possible. Also some improvements are possible.
 * /btpdeny <player> - Denies the teleport request from specified player.
 ![](https://dl.dropboxusercontent.com/s/8a0wytawau8dwuq/2017-08-30_11.54.38.png?dl=0)
 * /btprandom - Teleports you randomly in square big 10000 blocks.
+![](https://dl.dropboxusercontent.com/s/yzo8v3gmn1rlh13/2017-08-30_11.57.47.png?dl=0)
 * /back - Teleports you to place form which you have teleported last.
 * /btpallow <command> - Allows command in world in which command sender is.
 * /btpallow confirm - Confirms allowed command and saves it to world permission file,
