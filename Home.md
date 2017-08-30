@@ -12,6 +12,7 @@ It saves as much memory as it is possible. Also some improvements are possible.
 * /btpaccept <player> - Accepts the teleport request from specified player
 ![](https://dl.dropboxusercontent.com/s/s4nl1xkr2tu2axu/2017-08-30_11.52.43.png?dl=0)
 * /btpdeny <player> - Denies the teleport request from specified player.
+![](https://dl.dropboxusercontent.com/s/8a0wytawau8dwuq/2017-08-30_11.54.38.png?dl=0)
 * /btprandom - Teleports you randomly in square big 10000 blocks.
 * /back - Teleports you to place form which you have teleported last.
 * /btpallow <command> - Allows command in world in which command sender is.
