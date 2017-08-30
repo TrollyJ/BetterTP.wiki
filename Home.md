@@ -17,6 +17,8 @@ It saves as much memory as it is possible. Also some improvements are possible.
 ![](https://dl.dropboxusercontent.com/s/yzo8v3gmn1rlh13/2017-08-30_11.57.47.png?dl=0)
 * /back - Teleports you to place form which you have teleported last.
 * /btpallow <command> - Allows command in world in which command sender is.
+![](https://dl.dropboxusercontent.com/s/az9ee5kyzgrzbm5/2017-08-30_12.00.12.png?dl=0)
+![](https://dl.dropboxusercontent.com/s/yb7oibc1lipx9z2/2017-08-30_12.00.23.png?dl=0)
 * /btpallow confirm - Confirms allowed command and saves it to world permission file,
                     without this confirmation world permssions will not be saved and
                     it will not work.
