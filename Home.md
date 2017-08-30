@@ -32,10 +32,10 @@ It saves as much memory as it is possible. Also some improvements are possible.
 You can also change world permissions manually in BetterTP folder, i do not recommend editing in notepad from Microsoft.
 Edit it in Notepad++. When you mess it up just remove BetterTP folder and start server again or reload server.
 
-# Setting world permissions
+## Setting world permissions
 To set world permissions use command /btpallow confirm, this will allow setted commands in world in which the player is.
 To set the commands use command /btpallow and command without slash. Exaple: /btpallow btp
-* Full example
+### Full example
 You want to set world permissions (allowed commands will be /btpa, /btpaccept, /btpdeny, /btprandom) in "world". Go to "world". Type: 
 * /btpallow btpa, 
 * /btpallow btpaccept, 
