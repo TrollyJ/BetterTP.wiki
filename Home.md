@@ -43,3 +43,4 @@ You want to set world permissions (allowed commands will be /btpa, /btpaccept, /
 * /btpallow btprandom 
 and then confirm it: 
 * /btpallow confirm
+And it is done now. You can't bypass the world permissions even when you are op for now. This feature will be added.
