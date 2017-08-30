@@ -23,6 +23,8 @@ It saves as much memory as it is possible. Also some improvements are possible.
                     without this confirmation world permssions will not be saved and
                     it will not work.
 ## Permissions:
+![](https://dl.dropboxusercontent.com/s/93qxr4c3k42yefx/2017-08-30_14.26.58.png?dl=0)
+
 * bettertp.* - Allows usage of all commands, it is set by default to OP.
 * bettertp.request - Parental permission of permissions:
                    * bettertp.btpa
@@ -44,11 +46,17 @@ To set world permissions use command /btpallow confirm, this will allow setted c
 To set the commands use command /btpallow and command without slash. Exaple: /btpallow btp
 ### Full example
 You want to set world permissions (allowed commands will be /btpa, /btpaccept, /btpdeny, /btprandom) in "world". Go to "world". Type: 
-* /btpallow btpa, 
+* /btpallow btpa,
+![](https://dl.dropboxusercontent.com/s/ys9hwznoiwyz098/2017-08-30_14.29.34.png?dl=0)
 * /btpallow btpaccept, 
+![](https://dl.dropboxusercontent.com/s/e1wwtib0pczat66/2017-08-30_14.29.44.png?dl=0)
 * /btpallow btpdeny, 
+![](https://dl.dropboxusercontent.com/s/5o4us5oj2ypqxso/2017-08-30_14.29.54.png?dl=0)
 * /btpallow btprandom 
+![](https://dl.dropboxusercontent.com/s/t2duq3k8xrroate/2017-08-30_14.30.11.png?dl=0)
+![](https://dl.dropboxusercontent.com/s/xq7c2sp7yby6j4h/2017-08-30_14.30.22.png?dl=0)
 and then confirm it: 
 * /btpallow confirm
+![](https://dl.dropboxusercontent.com/s/t1fgjtxaj6fiyae/2017-08-30_14.30.34.png?dl=0)
 
 And it is done now. You can't bypass the world permissions even when you are op for now. This feature will be added.
