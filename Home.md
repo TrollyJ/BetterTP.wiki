@@ -35,8 +35,9 @@ Edit it in Notepad++. When you mess it up just remove BetterTP folder and start 
 # Setting world permissions
 To set world permissions use command /btpallow confirm, this will allow setted commands in world in which the player is.
 To set the commands use command /btpallow and command without slash. Exaple: /btpallow btp
-* Full example:
-You want to set world permissions (allowed commands will be /btpa, /btpaccept, /btpdeny, /btprandom) in "world". Go to "world". Type: * /btpallow btpa, 
+* Full example
+You want to set world permissions (allowed commands will be /btpa, /btpaccept, /btpdeny, /btprandom) in "world". Go to "world". Type: 
+* /btpallow btpa, 
 * /btpallow btpaccept, 
 * /btpallow btpdeny, 
 * /btpallow btprandom 
