@@ -9,7 +9,8 @@ It saves as much memory as it is possible. Also some improvements are possible.
 ![](https://dl.dropboxusercontent.com/s/hk7hjg949o868r1/2017-08-30_11.51.12.png?dl=0)
 * /btpa <player> - Sends teleport request to player.
 ![](https://dl.dropboxusercontent.com/s/38gp9zpv93i4tql/2017-08-30_11.52.20.png?dl=0)
-* /btpaccept <player> - Accepts the teleport request from specified player.
+* /btpaccept <player> - Accepts the teleport request from specified player
+![](https://dl.dropboxusercontent.com/s/s4nl1xkr2tu2axu/2017-08-30_11.52.43.png?dl=0)
 * /btpdeny <player> - Denies the teleport request from specified player.
 * /btprandom - Teleports you randomly in square big 10000 blocks.
 * /back - Teleports you to place form which you have teleported last.
