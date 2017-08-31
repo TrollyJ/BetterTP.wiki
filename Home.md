@@ -1,4 +1,4 @@
-# BetterTP 0.8 Wiki
+# BetterTP 0.81 Wiki
 Welcome to the BetterTP wiki!
 This is Spigot plugin, tested on versions 1.10, 1.9, 1.8 for now.
 You can download this plugin from https://dev.bukkit.org/projects/bettertp-v0-7 or https://www.spigotmc.org/resources/bettertp-v0-7.46355/.
@@ -26,7 +26,7 @@ It saves as much memory as it is possible. Also some improvements are possible.
 ## Permissions:
 ![](https://dl.dropboxusercontent.com/s/93qxr4c3k42yefx/2017-08-30_14.26.58.png?dl=0)
 
-* bettertp.* - Allows usage of all commands, it is set by default to OP.
+* bettertp.* - Allows usage of all commands and permissions, it is set by default to OP.
 * bettertp.request - Parental permission of permissions:
                    * bettertp.btpa
                    * bettertp.btpaccept
@@ -38,6 +38,7 @@ It saves as much memory as it is possible. Also some improvements are possible.
 * bettertp.btprandom - Allows command /btprandom.
 * bettertp.back - Allows command /back.
 * bettertp.setperm - Allows command /btpallow.
+* bettertp.bypass - Allows to bypass world permissions.
 
 You can also change world permissions manually in BetterTP folder, i do not recommend editing in notepad from Microsoft.
 Edit it in Notepad++. When you mess it up just remove BetterTP folder and start server again or reload server.
@@ -60,4 +61,4 @@ and then confirm it:
 * /btpallow confirm
 ![](https://dl.dropboxusercontent.com/s/t1fgjtxaj6fiyae/2017-08-30_14.30.34.png?dl=0)
 
-And it is done now. You can't bypass the world permissions even when you are op for now. This feature will be added.
+And it is done now.
