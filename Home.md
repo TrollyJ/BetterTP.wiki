@@ -23,7 +23,7 @@ It saves as much memory as it is possible. Also some improvements are possible.
 * /btpallow confirm - Confirms allowed command and saves it to world permission file,
                     without this confirmation world permssions will not be saved and
                     it will not work.
-*/btphere <player to teleport to your location> - Teleports player to you.
+* /btphere <player to teleport to your location> - Teleports player to you.
 ## Permissions:
 ![](https://dl.dropboxusercontent.com/s/93qxr4c3k42yefx/2017-08-30_14.26.58.png?dl=0)
 
