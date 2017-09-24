@@ -88,7 +88,7 @@ worldpermissions:
 ........btpdeny: true  
 ........btprandom: true  
 ........btphere: true
-........bsethome: true  
+........bsethome: true   
 ........bdelhome: true  
 ........bhome: true  
 ........back: true  
