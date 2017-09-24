@@ -59,39 +59,39 @@ You can set world permissions in game by using /bsetwp command.
 ### In file setting
  
 worldpermissions:  
-..world:  
-....btp: true  
-....btpa: true  
-....btpaccept: true  
-....btpdeny: true  
-....btprandom: true  
-....btphere: true  
-....bsethome: true  
-....bdelhome: true  
-....bhome: true  
-....back: true  
-..world_nether:  
-....btp: true  
-....btpa: true  
-....btpaccept: true  
-....btpdeny: true  
-....btprandom: true  
-....btphere: true  
-....bsethome: true  
-....bdelhome: true  
-....bhome: true  
-....back: true  
-..world_the_end:  
-....btp: true  
-....btpa: true  
-....btpaccept: true  
-....btpdeny: true  
-....btprandom: true  
-....btphere: true
-....bsethome: true  
-....bdelhome: true  
-....bhome: true  
-....back: true  
+.   world:  
+.      btp: true  
+.      btpa: true  
+.      btpaccept: true  
+.      btpdeny: true  
+.      btprandom: true  
+.      btphere: true  
+.      bsethome: true  
+.      bdelhome: true  
+.      bhome: true  
+.      back: true  
+.   world_nether:  
+.      btp: true  
+.      btpa: true  
+.      btpaccept: true  
+.      btpdeny: true  
+.      btprandom: true  
+.      btphere: true  
+.      bsethome: true  
+.      bdelhome: true  
+.      bhome: true  
+.      back: true  
+.   world_the_end:  
+.      btp: true  
+.      btpa: true  
+.      btpaccept: true  
+.      btpdeny: true  
+.      btprandom: true  
+.      btphere: true
+.      bsethome: true  
+.      bdelhome: true  
+.      bhome: true  
+.      back: true  
 removelagstime: 10 
 
 Dots are blank spaces!
