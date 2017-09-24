@@ -49,7 +49,7 @@ Edit it in Notepad++. When you mess it up just remove BetterTP folder and start 
 To set world permissions use command /bsetwp, it allows or forbids command in current world.
 Commands to allow or to forbid write without slash!
 ### Full example
-/bsetwp btp false - This will forbid command /btp in current world.
-/bsetwp btpa true - This will allow command /btpa in current world.
+* /bsetwp btp false - This will forbid command /btp in current world.
+* /bsetwp btpa true - This will allow command /btpa in current world.
 
 And it is done now.
