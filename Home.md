@@ -53,3 +53,45 @@ Commands to allow or to forbid write without slash!
 * /bsetwp btpa true - This will allow command /btpa in current world.
 
 And it is done now.
+## Config.yml
+### In game setting
+You can set world permissions in game by using /bsetwp command.
+### In file setting
+`worldpermissions:
+  world:
+    btp: true
+    btpa: true
+    btpaccept: true
+    btpdeny: true
+    btprandom: true
+    btphere: true
+    bsethome: true
+    bdelhome: true
+    bhome: true
+    back: true
+  world_nether:
+    btp: true
+    btpa: true
+    btpaccept: true
+    btpdeny: true
+    btprandom: true
+    btphere: true
+    bsethome: true
+    bdelhome: true
+    bhome: true
+    back: true
+  world_the_end:
+    btp: true
+    btpa: true
+    btpaccept: true
+    btpdeny: true
+    btprandom: true
+    btphere: true
+    bsethome: true
+    bdelhome: true
+    bhome: true
+    back: true
+removelagstime: 180`
+You can set world permissions here for each world.
+Period after which the back locations will be remove is "removelagstime".
+**It must be integer!** Time is expressed in seconds!
