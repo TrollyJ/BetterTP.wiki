@@ -58,9 +58,7 @@ And it is done now.
 You can set world permissions in game by using /bsetwp command.
 ### In file setting
 `worldpermissions:  
-
   world:  
-
     btp: true  
 
     btpa: true  
