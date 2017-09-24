@@ -98,5 +98,5 @@ removelagstime: 10
 
 Dots are blank spaces!
 You can set world permissions here for each world.
-Period after which the back locations will be remove is "removelagstime".
+Period after which the back locations will be removed is "removelagstime".
 **It must be integer!** Time is expressed in seconds!
